@@ -1,5 +1,8 @@
 # FORM-20156: Disproof of Conjecture 8.6 in Pesin & Climenhaga (2010)
 
+[![unsolved-science PR #4883](https://img.shields.io/badge/unsolved--science-PR%20%234883-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4883)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](DisproofConjecture86.lean)
+
 ## Source Reference
 
 - **Paper:** Yakov Pesin and Vaughn Climenhaga, *Open problems in the theory of non-uniform hyperbolicity*, Discrete and Continuous Dynamical Systems **27**(2) (2010), 589–607.
