@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4883](https://img.shields.io/badge/unsolved--science-PR%20%234883-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4883)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](DisproofConjecture86.lean)
+[![Verify Lean 4](https://github.com/sntntHb/pesin-climenhaga-conjecture86-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/pesin-climenhaga-conjecture86-lean4/actions/workflows/verify.yml)
 
 ## Source Reference
 
